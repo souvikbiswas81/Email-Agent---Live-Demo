@@ -1,0 +1,8 @@
+google-api-python-client
+google-auth-oauthlib
+google-auth-httplib2
+python-dotenv
+pymupdf
+python-docx
+groq
+tenacity
